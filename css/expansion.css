@@ -338,3 +338,233 @@
         padding: 10px 15px;
     }
 }
+
+/* =========================================
+   GOLDEN MARKETING - PHASE 2 ENHANCEMENTS
+   ========================================= */
+
+/* Leadership roadmap */
+.roadmap-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.roadmap-card {
+    padding: 32px;
+    background: #fff;
+    border: 1px solid #e6ece7;
+    transition: .3s ease;
+}
+
+.roadmap-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 18px 40px rgba(0,0,0,.06);
+}
+
+.roadmap-card h3 {
+    font-family: var(--heading);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.roadmap-card p {
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+/* Department cards */
+.department-grid .expansion-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.department-focus {
+    display: inline-block;
+    margin-top: auto;
+    padding-top: 22px;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .8px;
+    text-transform: uppercase;
+}
+
+/* Workflow sections */
+.workflow-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.workflow-card {
+    padding: 28px;
+    background: #fff;
+    border: 1px solid #e6ece7;
+    transition: .3s ease;
+}
+
+.workflow-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.workflow-number {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: 25px;
+    background: var(--green-dark);
+    color: var(--gold);
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.workflow-card h3 {
+    font-family: var(--heading);
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.workflow-card p {
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.workflow-card small {
+    display: block;
+    margin-top: 20px;
+    color: var(--green);
+    font-size: 10px;
+    font-weight: 800;
+    line-height: 1.6;
+    text-transform: uppercase;
+    letter-spacing: .6px;
+}
+
+/* Project presentation */
+.project-disclaimer {
+    margin-top: 35px;
+}
+
+.disclosure-note {
+    margin-top: 28px;
+    padding: 18px 22px;
+    background: #edf4ef;
+    border-left: 3px solid var(--gold);
+    color: #53645a;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Portfolio */
+.portfolio-grid .expansion-card {
+    overflow: hidden;
+}
+
+.portfolio-category {
+    display: inline-block;
+    margin-top: 18px;
+    color: var(--green);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.portfolio-placeholder {
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-placeholder::after {
+    content: "";
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    right: -65px;
+    bottom: -90px;
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 50%;
+    box-shadow: 0 0 0 22px rgba(255,255,255,.025),
+                0 0 0 44px rgba(255,255,255,.025);
+    pointer-events: none;
+}
+
+/* Case study structure */
+.case-study-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+}
+
+.case-study-step {
+    padding: 24px;
+    border: 1px solid #e6ece7;
+    background: #fff;
+}
+
+.case-study-step > span {
+    display: block;
+    margin-bottom: 24px;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.case-study-step h3 {
+    font-family: var(--heading);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.case-study-step p {
+    color: #718078;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Responsive refinements */
+@media (max-width: 1000px) {
+    .case-study-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .workflow-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .roadmap-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .roadmap-grid,
+    .workflow-grid,
+    .case-study-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .roadmap-card,
+    .workflow-card,
+    .case-study-step {
+        padding: 24px;
+    }
+
+    .expansion-section {
+        padding: 65px 0;
+    }
+
+    .portfolio-intro {
+        gap: 28px;
+    }
+
+    .project-disclaimer {
+        margin-top: 24px;
+    }
+}
