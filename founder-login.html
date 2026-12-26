@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071b17">
+
+    <title>Founder Access | Golden Marketing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/founder.css">
+</head>
+
+<body class="founder-body">
+
+    <main class="login-layout">
+
+        <section class="login-brand-panel">
+
+            <a href="index.html" class="founder-brand">
+                <span class="founder-logo">G</span>
+                <span>
+                    GOLDEN
+                    <small>MARKETING</small>
+                </span>
+            </a>
+
+            <div class="login-brand-content">
+                <span class="founder-label">PRIVATE MANAGEMENT ACCESS</span>
+
+                <h1>
+                    Lead with<br>
+                    <span>clarity.</span>
+                </h1>
+
+                <p>
+                    A private workspace for managing the
+                    development and direction of Golden Marketing.
+                </p>
+
+                <div class="brand-tagline">
+                    STRATEGY. CREATIVITY. GROWTH.
+                </div>
+            </div>
+
+            <div class="login-footer">
+                © <span id="loginYear"></span> Golden Marketing
+            </div>
+
+        </section>
+
+        <section class="login-form-panel">
+
+            <div class="login-card">
+
+                <a href="index.html" class="back-home">
+                    ← Back to website
+                </a>
+
+                <span class="section-kicker">FOUNDER PORTAL</span>
+
+                <h2>Welcome back.</h2>
+
+                <p class="login-description">
+                    Sign in using your authorised founder account.
+                </p>
+
+                <form id="founderLoginForm">
+
+                    <label for="founderEmail">Email address</label>
+
+                    <input
+                        type="email"
+                        id="founderEmail"
+                        placeholder="Your founder email"
+                        autocomplete="username"
+                        required
+                    >
+
+                    <label for="founderPassword">Password</label>
+
+                    <input
+                        type="password"
+                        id="founderPassword"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button type="submit" id="loginButton">
+                        Sign In <span>↗</span>
+                    </button>
+
+                    <p id="loginMessage" class="form-message"></p>
+
+                </form>
+
+                <div class="security-note">
+                    <span>◆</span>
+                    Authorised access only. Account registration
+                    is managed privately by the company founder.
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script>
+        document.getElementById("loginYear").textContent =
+            new Date().getFullYear();
+    </script>
+
+    <script type="module" src="js/founder-auth.js"></script>
+
+</body>
+</html>
