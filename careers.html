@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore careers, professional development and future opportunities at Golden Marketing.">
+
+    <meta name="theme-color" content="#071b17">
+
+    <title>Careers & Opportunities | Golden Marketing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/expansion.css">
+
+    <style>
+        .careers-intro {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .careers-intro p {
+            color: #718078;
+            font-size: 14px;
+            line-height: 1.95;
+            margin-bottom: 17px;
+        }
+
+        .careers-highlight {
+            padding: 40px;
+            background: var(--green-dark);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .careers-highlight::after {
+            content: "G";
+            position: absolute;
+            right: -15px;
+            bottom: -100px;
+            font-size: 260px;
+            font-weight: 800;
+            color: rgba(255,255,255,.035);
+            pointer-events: none;
+        }
+
+        .careers-highlight small {
+            color: var(--gold);
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        .careers-highlight h2 {
+            font-family: var(--heading);
+            font-size: 30px;
+            line-height: 1.3;
+            margin: 25px 0;
+        }
+
+        .careers-highlight p {
+            color: #b7c7bd;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        .opportunity-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .opportunity-card {
+            padding: 30px;
+            background: white;
+            border: 1px solid #e6ece7;
+        }
+
+        .opportunity-card span {
+            color: var(--green);
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+        }
+
+        .opportunity-card h3 {
+            font-family: var(--heading);
+            font-size: 20px;
+            margin: 25px 0 13px;
+        }
+
+        .opportunity-card p {
+            color: #718078;
+            font-size: 13px;
+            line-height: 1.85;
+        }
+
+        .careers-notice {
+            padding: 35px;
+            background: #edf4ef;
+            border-left: 4px solid var(--gold);
+        }
+
+        .careers-notice h3 {
+            font-family: var(--heading);
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .careers-notice p {
+            color: #617067;
+            font-size: 13px;
+            line-height: 1.9;
+        }
+
+        @media(max-width: 750px) {
+            .careers-intro {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .opportunity-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+<header class="header">
+
+    <nav class="navbar container">
+
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">G</span>
+
+            <span class="brand-name">
+                GOLDEN
+                <small>MARKETING</small>
+            </span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="navLinks"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="services.html">What We Do</a>
+
+            <details class="nav-dropdown">
+                <summary>Company</summary>
+
+                <div class="dropdown-menu">
+                    <a href="leadership.html">Leadership & Governance</a>
+                    <a href="departments.html">Departments</a>
+                    <a href="careers.html">Careers</a>
+                </div>
+            </details>
+
+            <details class="nav-dropdown">
+                <summary>Our Work</summary>
+
+                <div class="dropdown-menu">
+                    <a href="projects.html">Projects</a>
+                    <a href="portfolio.html">Portfolio</a>
+                </div>
+            </details>
+
+            <a href="index.html#approach">Our Approach</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <a href="contact.html" class="nav-cta">
+            Let's Talk <span>↗</span>
+        </a>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="page-hero">
+
+        <div class="container">
+
+            <span class="section-label">
+                CAREERS & OPPORTUNITIES
+            </span>
+
+            <h1>
+                Build something<br>
+                <span>meaningful.</span>
+            </h1>
+
+            <p>
+                We believe strong organisations are built by
+                curious minds, diverse capabilities and people
+                who are committed to turning ideas into impact.
+            </p>
+
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Careers
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- INTRODUCTION -->
+
+    <section class="expansion-section">
+
+        <div class="container careers-intro">
+
+            <div>
+
+                <span class="section-label">
+                    GROW WITH US
+                </span>
+
+                <div class="expansion-heading">
+
+                    <h2>
+                        The future is built by
+                        <span>people with ideas.</span>
+                    </h2>
+
+                </div>
+
+                <p>
+                    Golden Marketing is building an organisation
+                    around strategy, creativity, research,
+                    communications, technology and business growth.
+                </p>
+
+                <p>
+                    As the company develops, we aim to create
+                    opportunities for talented individuals to
+                    contribute their expertise, learn, collaborate
+                    and grow professionally.
+                </p>
+
+                <p>
+                    We value initiative, accountability,
+                    professionalism, curiosity and a willingness
+                    to keep learning.
+                </p>
+
+            </div>
+
+
+            <div class="careers-highlight">
+
+                <small>OUR PHILOSOPHY</small>
+
+                <h2>
+                    Talent creates possibilities.
+                    Purpose gives them direction.
+                </h2>
+
+                <p>
+                    We want to build a working environment where
+                    ideas are respected, responsibilities are
+                    taken seriously and good work contributes
+                    to a bigger vision.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- OPPORTUNITY AREAS -->
+
+    <section class="expansion-section soft">
+
+        <div class="container">
+
+            <div class="expansion-heading">
+
+                <span class="section-label">
+                    AREAS OF INTEREST
+                </span>
+
+                <h2>
+                    Where your skills can
+                    <span>make a difference.</span>
+                </h2>
+
+                <p>
+                    These are areas of professional interest
+                    aligned with the company's proposed
+                    functional structure. They are not
+                    announcements of current vacancies.
+                </p>
+
+            </div>
+
+
+            <div class="opportunity-grid">
+
+                <article class="opportunity-card">
+
+                    <span>01 / STRATEGY</span>
+
+                    <h3>
+                        Strategy & Business Development
+                    </h3>
+
+                    <p>
+                        Business research, market analysis,
+                        strategic planning, opportunity
+                        identification and partnership development.
+                    </p>
+
+                </article>
+
+
+                <article class="opportunity-card">
+
+                    <span>02 / MARKETING</span>
+
+                    <h3>
+                        Marketing & Communications
+                    </h3>
+
+                    <p>
+                        Marketing campaigns, brand communication,
+                        social media, content strategy and
+                        audience engagement.
+                    </p>
+
+                </article>
+
+
+                <article class="opportunity-card">
+
+                    <span>03 / CREATIVE</span>
+
+                    <h3>
+                        Creative & Design
+                    </h3>
+
+                    <p>
+                        Graphic design, visual identity,
+                        creative direction, multimedia
+                        production and storytelling.
+                    </p>
+
+                </article>
+
+
+                <article class="opportunity-card">
+
+                    <span>04 / RESEARCH</span>
+
+                    <h3>
+                        Research & Insights
+                    </h3>
+
+                    <p>
+                        Consumer research, market intelligence,
+                        data analysis, reporting and
+                        business insights.
+                    </p>
+
+                </article>
+
+
+                <article class="opportunity-card">
+
+                    <span>05 / TECHNOLOGY</span>
+
+                    <h3>
+                        Digital & Technology
+                    </h3>
+
+                    <p>
+                        Website development, digital experiences,
+                        technology solutions and innovation.
+                    </p>
+
+                </article>
+
+
+                <article class="opportunity-card">
+
+                    <span>06 / OPERATIONS</span>
+
+                    <h3>
+                        Business Operations
+                    </h3>
+
+                    <p>
+                        Project coordination, administration,
+                        operational planning and organisational
+                        development.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- APPLICATION NOTICE -->
+
+    <section class="expansion-section">
+
+        <div class="container">
+
+            <div class="careers-notice">
+
+                <h3>
+                    Building towards future opportunities
+                </h3>
+
+                <p>
+                    Golden Marketing is currently developing
+                    its organisational capabilities. No
+                    specific employment vacancies are being
+                    advertised on this page at present.
+                    Opportunities will be communicated through
+                    official company channels when available.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="page-cta">
+
+        <div class="container">
+
+            <span class="section-label">
+                START A CONVERSATION
+            </span>
+
+            <h2>
+                Have the skills, ideas or ambition
+                to contribute to <span>what's next?</span>
+            </h2>
+
+            <p>
+                Get in touch and introduce yourself.
+            </p>
+
+            <a href="contact.html" class="button button-gold">
+                Contact Golden Marketing
+                <span>↗</span>
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="footer-top">
+
+            <a href="index.html" class="brand">
+
+                <span class="brand-symbol">G</span>
+
+                <span class="brand-name">
+                    GOLDEN
+                    <small>MARKETING</small>
+                </span>
+
+            </a>
+
+            <p>
+                Strategy. Creativity. Growth.
+            </p>
+
+            <a href="#top" class="back-top">
+                Back to top ↑
+            </a>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © <span id="currentYear"></span> Golden Marketing.
+                All rights reserved.
+            </p>
+
+            <p>
+                Built for what's next.
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<script src="js/main.js"></script>
+<script src="js/site-navigation.js"></script>
+
+<script>
+    document.getElementById("currentYear").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
