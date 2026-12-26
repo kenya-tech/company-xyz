@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071b17">
+
+    <title>Founder Dashboard | Golden Marketing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/founder.css">
+</head>
+
+<body class="dashboard-body">
+
+    <div class="dashboard-shell">
+
+        <aside class="sidebar">
+
+            <a href="index.html" class="founder-brand">
+                <span class="founder-logo">G</span>
+                <span>
+                    GOLDEN
+                    <small>MARKETING</small>
+                </span>
+            </a>
+
+            <div class="sidebar-label">WORKSPACE</div>
+
+            <nav class="dashboard-nav">
+
+                <a href="#overview" class="active">Overview</a>
+                <a href="#services">Services</a>
+                <a href="#projects">Projects</a>
+                <a href="#portfolio">Portfolio</a>
+                <a href="#notes">Company Notes</a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="index.html" target="_blank">
+                    View Public Website ↗
+                </a>
+
+                <button id="logoutButton" class="logout-button">
+                    Sign Out
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+
+                <div>
+                    <span class="section-kicker">GOLDEN MARKETING / MANAGEMENT</span>
+                    <h1>Founder Dashboard</h1>
+                </div>
+
+                <div class="founder-user">
+                    <span class="user-avatar">G</span>
+
+                    <div>
+                        <strong>Founder</strong>
+                        <small id="founderEmailDisplay">Loading...</small>
+                    </div>
+                </div>
+
+            </header>
+
+
+            <section id="overview" class="dashboard-section">
+
+                <div class="welcome-panel">
+
+                    <div>
+                        <span class="founder-label">PRIVATE COMPANY WORKSPACE</span>
+
+                        <h2>Welcome to your workspace.</h2>
+
+                        <p>
+                            Manage your company's service catalogue,
+                            project records, portfolio entries and
+                            internal notes from one place.
+                        </p>
+                    </div>
+
+                    <div class="welcome-mark">G</div>
+
+                </div>
+
+
+                <div class="stat-grid">
+
+                    <article class="stat-card">
+                        <span>Services</span>
+                        <strong id="serviceCount">0</strong>
+                        <small>Records in your workspace</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>Projects</span>
+                        <strong id="projectCount">0</strong>
+                        <small>Company project records</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>Portfolio Entries</span>
+                        <strong id="portfolioCount">0</strong>
+                        <small>Portfolio records</small>
+                    </article>
+
+                    <article class="stat-card">
+                        <span>Company Notes</span>
+                        <strong id="noteCount">0</strong>
+                        <small>Private internal notes</small>
+                    </article>
+
+                </div>
+
+                <div class="dashboard-info">
+                    <strong>Company status</strong>
+                    <p>
+                        Founder-led company workspace. These figures
+                        represent records entered into this dashboard,
+                        not verified clients, revenue or completed work.
+                    </p>
+                </div>
+
+            </section>
+
+
+            <section id="services" class="dashboard-section">
+
+                <div class="dashboard-section-heading">
+                    <div>
+                        <span class="section-kicker">01 / SERVICE MANAGEMENT</span>
+                        <h2>Services</h2>
+                        <p>Manage the services listed in your workspace.</p>
+                    </div>
+                </div>
+
+                <form id="serviceForm" class="management-form">
+
+                    <input
+                        type="text"
+                        id="serviceName"
+                        placeholder="Service name"
+                        required
+                    >
+
+                    <textarea
+                        id="serviceDescription"
+                        placeholder="Describe the service"
+                        rows="3"
+                        required
+                    ></textarea>
+
+                    <button type="submit">Add Service +</button>
+
+                </form>
+
+                <div id="servicesList" class="record-list"></div>
+
+            </section>
+
+
+            <section id="projects" class="dashboard-section">
+
+                <div class="dashboard-section-heading">
+                    <div>
+                        <span class="section-kicker">02 / PROJECT MANAGEMENT</span>
+                        <h2>Projects</h2>
+                        <p>Record proposed, active and completed projects accurately.</p>
+                    </div>
+                </div>
+
+                <form id="projectForm" class="management-form">
+
+                    <input
+                        type="text"
+                        id="projectName"
+                        placeholder="Project name"
+                        required
+                    >
+
+                    <textarea
+                        id="projectDescription"
+                        placeholder="Project description"
+                        rows="3"
+                        required
+                    ></textarea>
+
+                    <select id="projectStatus" required>
+                        <option value="Proposed">Proposed</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                        <option value="On Hold">On Hold</option>
+                    </select>
+
+                    <button type="submit">Add Project +</button>
+
+                </form>
+
+                <div id="projectsList" class="record-list"></div>
+
+            </section>
+
+
+            <section id="portfolio" class="dashboard-section">
+
+                <div class="dashboard-section-heading">
+                    <div>
+                        <span class="section-kicker">03 / PORTFOLIO MANAGEMENT</span>
+                        <h2>Portfolio</h2>
+                        <p>Record work that is suitable for public presentation.</p>
+                    </div>
+                </div>
+
+                <form id="portfolioForm" class="management-form">
+
+                    <input
+                        type="text"
+                        id="portfolioName"
+                        placeholder="Portfolio entry title"
+                        required
+                    >
+
+                    <textarea
+                        id="portfolioDescription"
+                        placeholder="Describe the work. Do not claim unverified results."
+                        rows="3"
+                        required
+                    ></textarea>
+
+                    <select id="portfolioStatus">
+                        <option value="Draft">Draft</option>
+                        <option value="Approved for Publication">Approved for Publication</option>
+                    </select>
+
+                    <button type="submit">Add Portfolio Entry +</button>
+
+                </form>
+
+                <div id="portfolioList" class="record-list"></div>
+
+            </section>
+
+
+            <section id="notes" class="dashboard-section">
+
+                <div class="dashboard-section-heading">
+                    <div>
+                        <span class="section-kicker">04 / INTERNAL MANAGEMENT</span>
+                        <h2>Company Notes</h2>
+                        <p>Private notes for planning and business development.</p>
+                    </div>
+                </div>
+
+                <form id="noteForm" class="management-form">
+
+                    <input
+                        type="text"
+                        id="noteTitle"
+                        placeholder="Note title"
+                        required
+                    >
+
+                    <textarea
+                        id="noteContent"
+                        placeholder="Write your company note..."
+                        rows="4"
+                        required
+                    ></textarea>
+
+                    <button type="submit">Save Note +</button>
+
+                </form>
+
+                <div id="notesList" class="record-list"></div>
+
+            </section>
+
+
+            <footer class="dashboard-footer">
+                © <span id="dashboardYear"></span> Golden Marketing.
+                Private founder workspace.
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script type="module" src="js/founder-dashboard.js"></script>
+
+</body>
+</html>
