@@ -1,0 +1,340 @@
+
+/* GOLDEN MARKETING - CORPORATE EXPANSION PAGES */
+
+/* Dropdown navigation */
+.nav-dropdown {
+    position: relative;
+}
+
+.nav-dropdown summary {
+    list-style: none;
+    cursor: pointer;
+    color: #e7eee9;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 10px 0;
+}
+
+.nav-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.nav-dropdown summary::after {
+    content: "⌄";
+    margin-left: 7px;
+    color: var(--gold);
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -18px;
+    min-width: 205px;
+    padding: 10px;
+    background: #08221b;
+    border: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 15px 35px rgba(0,0,0,.2);
+    z-index: 100;
+}
+
+.nav-dropdown[open] .dropdown-menu {
+    display: grid;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 13px;
+    color: #dce8e0;
+    font-size: 12px;
+}
+
+.dropdown-menu a:hover {
+    background: rgba(255,255,255,.08);
+    color: var(--gold);
+}
+
+/* Shared expansion page sections */
+.expansion-section {
+    padding: 90px 0;
+    background: white;
+}
+
+.expansion-section.soft {
+    background: var(--light-bg);
+}
+
+.expansion-heading {
+    max-width: 720px;
+    margin-bottom: 45px;
+}
+
+.expansion-heading h2 {
+    font-family: var(--heading);
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+.expansion-heading h2 span {
+    color: var(--green);
+}
+
+.expansion-heading p {
+    color: #718078;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.expansion-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.expansion-card {
+    padding: 32px;
+    min-height: 240px;
+    background: white;
+    border: 1px solid #e6ece7;
+    transition: .3s ease;
+}
+
+.soft .expansion-card {
+    background: white;
+}
+
+.expansion-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+    box-shadow: 0 18px 40px rgba(0,0,0,.06);
+}
+
+.expansion-card .card-number {
+    display: block;
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+}
+
+.expansion-card h3 {
+    font-family: var(--heading);
+    font-size: 20px;
+    margin-bottom: 13px;
+}
+
+.expansion-card p {
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.85;
+}
+
+.expansion-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* Leadership */
+.leadership-feature {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.leadership-mark {
+    min-height: 330px;
+    display: grid;
+    place-items: center;
+    background:
+        radial-gradient(circle at 50% 50%, rgba(190,151,72,.22), transparent 48%),
+        var(--green-dark);
+    color: var(--gold);
+    font-family: var(--heading);
+    font-size: 170px;
+    font-weight: 800;
+}
+
+.leadership-copy h2 {
+    font-family: var(--heading);
+    font-size: clamp(30px, 4vw, 44px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.leadership-copy p {
+    color: #718078;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.governance-list {
+    border-top: 1px solid #e4ebe5;
+}
+
+.governance-row {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid #e4ebe5;
+}
+
+.governance-row > span {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.governance-row h3 {
+    font-family: var(--heading);
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.governance-row p {
+    color: #718078;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* Projects */
+.project-status {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 7px 10px;
+    background: #edf4ef;
+    color: var(--green);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card .project-bottom {
+    margin-top: auto;
+    padding-top: 25px;
+    color: var(--green);
+    font-size: 11px;
+    font-weight: 800;
+}
+
+/* Portfolio */
+.portfolio-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: end;
+}
+
+.portfolio-note {
+    padding: 28px;
+    background: var(--green-dark);
+    color: white;
+}
+
+.portfolio-note h3 {
+    font-family: var(--heading);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.portfolio-note p {
+    color: #b7c7bd;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.portfolio-placeholder {
+    min-height: 230px;
+    display: grid;
+    place-items: center;
+    padding: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #08221b, #164b36);
+    color: white;
+}
+
+.portfolio-placeholder span {
+    display: block;
+    color: var(--gold);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.portfolio-placeholder h3 {
+    font-family: var(--heading);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.portfolio-placeholder p {
+    color: #bdcbc2;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .expansion-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .leadership-feature,
+    .portfolio-intro {
+        gap: 35px;
+    }
+}
+
+@media (max-width: 700px) {
+    .expansion-section {
+        padding: 70px 0;
+    }
+
+    .expansion-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .leadership-feature,
+    .portfolio-intro {
+        grid-template-columns: 1fr;
+    }
+
+    .leadership-mark {
+        min-height: 230px;
+        font-size: 120px;
+    }
+
+    .nav-dropdown {
+        width: 100%;
+    }
+
+    .nav-dropdown summary {
+        font-size: 14px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        margin-top: 8px;
+        box-shadow: none;
+        border: 0;
+        border-left: 1px solid rgba(255,255,255,.2);
+        margin-left: 8px;
+    }
+
+    .dropdown-menu a {
+        padding: 10px 15px;
+    }
+}
