@@ -1,8 +1,10 @@
+
 import { auth, db } from "./firebase-config.js";
 
 import {
     signInWithEmailAndPassword,
-    onAuthStateChanged
+    onAuthStateChanged,
+    signOut
 } from "https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js";
 
 import {
@@ -36,7 +38,7 @@ onAuthStateChanged(auth, async (user) => {
         if (authorised) {
             window.location.replace("founder-dashboard.html");
         } else {
-            await auth.signOut();
+            await signOut(auth);
             showMessage("This account is not authorised for founder access.");
         }
     } catch (error) {
@@ -65,7 +67,7 @@ loginForm.addEventListener("submit", async (event) => {
         const authorised = await isAuthorisedFounder(credentials.user);
 
         if (!authorised) {
-            await auth.signOut();
+            await signOut(auth);
             showMessage("Access denied. This account is not an authorised founder.");
             return;
         }
