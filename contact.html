@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Golden Marketing about marketing services, projects and partnerships.">
+    <meta name="theme-color" content="#071b17">
+    <title>Contact Us | Golden Marketing</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="brand">
+            <span class="brand-symbol">G</span>
+            <span class="brand-name">GOLDEN<small>MARKETING</small></span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">What We Do</a>
+            <a href="index.html#approach">Our Approach</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <a href="contact.html" class="nav-cta">Let's Talk <span>↗</span></a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-label">CONTACT GOLDEN MARKETING</span>
+            <h1>Let's start a<br><span>conversation.</span></h1>
+            <p>
+                Whether you have a project, a partnership idea or
+                a business opportunity, we would like to hear from you.
+            </p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / Contact
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container contact-page-grid">
+
+            <div class="contact-information">
+                <span class="section-label">GET IN TOUCH</span>
+                <h2 class="page-heading">
+                    Good things begin with <span>a conversation.</span>
+                </h2>
+
+                <p class="page-copy">
+                    Use the enquiry form to tell us about your
+                    organisation, project or proposed collaboration.
+                </p>
+
+                <div class="contact-info-item">
+                    <span class="info-icon">✉</span>
+                    <div>
+                        <small>EMAIL</small>
+                        <p>info@goldenmarketing.co.ke</p>
+                    </div>
+                </div>
+
+                <div class="contact-info-item">
+                    <span class="info-icon">◎</span>
+                    <div>
+                        <small>BUSINESS ENQUIRIES</small>
+                        <p>Projects, partnerships and collaborations</p>
+                    </div>
+                </div>
+
+                <p class="contact-disclaimer">
+                    The email address above is a proposed placeholder.
+                    Replace it with your verified company email before
+                    publishing the website.
+                </p>
+            </div>
+
+            <form class="enquiry-form" id="enquiryForm">
+
+                <h3>Send an enquiry</h3>
+                <p>Complete the details below to prepare your message.</p>
+
+                <label for="fullName">Full name</label>
+                <input type="text" id="fullName" name="fullName"
+                    placeholder="Your name" required>
+
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email"
+                    placeholder="you@example.com" required>
+
+                <label for="organisation">Organisation (optional)</label>
+                <input type="text" id="organisation" name="organisation"
+                    placeholder="Company or organisation">
+
+                <label for="enquiryType">Nature of enquiry</label>
+                <select id="enquiryType" name="enquiryType" required>
+                    <option value="">Select an enquiry type</option>
+                    <option value="Marketing services">Marketing services</option>
+                    <option value="Brand development">Brand development</option>
+                    <option value="Research and insights">Research and insights</option>
+                    <option value="Business partnership">Business partnership</option>
+                    <option value="Investment enquiry">Investment enquiry</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" rows="6"
+                    placeholder="Tell us a little about your enquiry..."
+                    required></textarea>
+
+                <button type="submit" class="button button-gold form-submit">
+                    Prepare Email <span>↗</span>
+                </button>
+
+                <p class="form-note" id="formMessage">
+                    This form opens your email application. It does not
+                    submit or store information on a server.
+                </p>
+
+            </form>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="container footer-top">
+        <a href="index.html" class="brand footer-brand">
+            <span class="brand-symbol">G</span>
+            <span class="brand-name">GOLDEN<small>MARKETING</small></span>
+        </a>
+        <p>Strategy. Creativity. Growth.</p>
+        <a href="#" class="back-top">Back to top ↑</a>
+    </div>
+    <div class="container footer-bottom">
+        <span>© <span id="currentYear"></span> Golden Marketing. All rights reserved.</span>
+        <span>Built for what is next.</span>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
