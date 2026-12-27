@@ -796,3 +796,821 @@ a.service-card {
     margin-top: 35px;
     text-align: center;
 }
+
+/* =========================================================
+   COMPANY XYZ — FUTURISTIC CORPORATE DESIGN
+   Brand: Strategy. Creativity. Growth.
+   Tagline: Built for what's next.
+   ========================================================= */
+
+/* 1. BRAND VARIABLES */
+:root {
+    --gm-ink: #071713;
+    --gm-ink-2: #0b211b;
+    --gm-ink-3: #12372b;
+    --gm-emerald: #087b54;
+    --gm-emerald-light: #10a875;
+    --gm-gold: #d8b45c;
+    --gm-gold-light: #f0d58d;
+    --gm-white: #ffffff;
+    --gm-paper: #f6f8f5;
+    --gm-muted: #718078;
+    --gm-border: rgba(7, 23, 19, 0.10);
+    --gm-shadow: 0 18px 50px rgba(7, 23, 19, 0.09);
+    --gm-radius: 18px;
+}
+
+/* 2. GLOBAL RESET */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    margin: 0;
+    background: var(--gm-paper);
+    color: var(--gm-ink);
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: var(--gm-emerald);
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+a:hover {
+    color: var(--gm-gold);
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+::selection {
+    background: var(--gm-emerald);
+    color: white;
+}
+
+/* 3. TYPOGRAPHY */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--gm-ink);
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -0.035em;
+}
+
+h1 {
+    font-size: clamp(2.7rem, 6vw, 5.5rem);
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3.3rem);
+}
+
+h3 {
+    font-size: 1.35rem;
+}
+
+p {
+    color: var(--gm-muted);
+}
+
+.section-title {
+    max-width: 760px;
+    margin: 0 auto 18px;
+    text-align: center;
+}
+
+.section-title h2 {
+    margin-bottom: 14px;
+}
+
+.section-title p {
+    font-size: 1.05rem;
+}
+
+/* 4. NAVIGATION */
+header,
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--gm-border);
+}
+
+.navbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 12px 6%;
+}
+
+.brand,
+.logo,
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--gm-ink);
+    font-size: 1.25rem;
+    font-weight: 850;
+    letter-spacing: -0.04em;
+}
+
+.brand:hover,
+.logo:hover,
+.navbar-brand:hover {
+    color: var(--gm-emerald);
+}
+
+.brand-symbol {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    color: white;
+    background: linear-gradient(135deg, var(--gm-emerald), var(--gm-ink));
+    box-shadow: 0 7px 20px rgba(8, 123, 84, 0.22);
+}
+
+.nav-links,
+.nav-menu,
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a,
+.nav-menu a,
+.navbar ul a {
+    color: var(--gm-ink);
+    font-size: 0.91rem;
+    font-weight: 650;
+}
+
+.nav-links a:hover,
+.nav-menu a:hover,
+.navbar ul a:hover {
+    color: var(--gm-emerald);
+}
+
+.nav-links .active,
+.nav-menu .active {
+    color: var(--gm-emerald);
+}
+
+.dropdown-menu,
+.dropdown-content {
+    background: white;
+    border: 1px solid var(--gm-border);
+    border-radius: 14px;
+    box-shadow: var(--gm-shadow);
+    padding: 12px;
+}
+
+.dropdown-menu a,
+.dropdown-content a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 8px;
+}
+
+.dropdown-menu a:hover,
+.dropdown-content a:hover {
+    background: var(--gm-paper);
+}
+
+/* 5. BUTTONS */
+.btn,
+button,
+.button {
+    border-radius: 999px;
+    padding: 13px 25px;
+    font-weight: 750;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                background 0.3s ease;
+}
+
+.btn-primary,
+.primary-btn,
+.button-primary {
+    color: white;
+    background: linear-gradient(135deg, var(--gm-emerald), #07563d);
+    box-shadow: 0 8px 22px rgba(8, 123, 84, 0.2);
+}
+
+.btn-primary:hover,
+.primary-btn:hover,
+.button-primary:hover {
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(8, 123, 84, 0.28);
+}
+
+.btn-secondary,
+.secondary-btn,
+.button-secondary {
+    color: var(--gm-ink);
+    background: white;
+    border: 1px solid var(--gm-border);
+}
+
+.btn-secondary:hover,
+.secondary-btn:hover,
+.button-secondary:hover {
+    color: var(--gm-emerald);
+    border-color: var(--gm-emerald);
+    transform: translateY(-3px);
+}
+
+.btn-gold {
+    color: var(--gm-ink);
+    background: var(--gm-gold);
+}
+
+.btn-gold:hover {
+    background: var(--gm-gold-light);
+    transform: translateY(-3px);
+}
+
+/* 6. HOMEPAGE HERO */
+.hero {
+    position: relative;
+    min-height: 690px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    padding: 100px 7%;
+    color: white;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(16, 168, 117, 0.22), transparent 35%),
+        radial-gradient(circle at 15% 85%, rgba(216, 180, 92, 0.12), transparent 30%),
+        linear-gradient(120deg, #06140f 0%, #0b211b 55%, #12372b 100%);
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.16;
+    background-image:
+        linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+    background-size: 55px 55px;
+    mask-image: linear-gradient(to right, black, transparent);
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 480px;
+    height: 480px;
+    right: -150px;
+    top: 5%;
+    border: 1px solid rgba(216, 180, 92, 0.22);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 45px rgba(216, 180, 92, 0.025),
+        0 0 0 90px rgba(216, 180, 92, 0.025);
+    animation: slowRotate 30s linear infinite;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+}
+
+.hero h1,
+.hero h2 {
+    color: white;
+}
+
+.hero p {
+    max-width: 650px;
+    color: rgba(255, 255, 255, 0.75);
+    font-size: 1.12rem;
+}
+
+.hero h1 span,
+.hero .highlight {
+    color: var(--gm-gold);
+}
+
+.hero .btn {
+    margin: 12px 10px 0 0;
+}
+
+.hero-tag,
+.eyebrow,
+.section-eyebrow {
+    display: inline-block;
+    margin-bottom: 18px;
+    color: var(--gm-gold);
+    font-size: 0.78rem;
+    font-weight: 850;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+}
+
+/* 7. INNER PAGE HERO */
+.page-hero {
+    position: relative;
+    padding: 100px 7%;
+    text-align: center;
+    color: white;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(16,168,117,.18), transparent 35%),
+        linear-gradient(120deg, var(--gm-ink), var(--gm-ink-3));
+}
+
+.page-hero h1,
+.page-hero h2 {
+    color: white;
+}
+
+.page-hero p {
+    max-width: 700px;
+    margin: 18px auto 0;
+    color: rgba(255,255,255,.75);
+}
+
+.page-hero::after {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 1px solid rgba(216,180,92,.18);
+    border-radius: 50%;
+    right: -90px;
+    bottom: -150px;
+}
+
+/* 8. SECTIONS */
+section {
+    position: relative;
+}
+
+.section,
+.content-section {
+    padding: 85px 7%;
+}
+
+.section-light {
+    background: white;
+}
+
+.section-dark {
+    color: white;
+    background: var(--gm-ink);
+}
+
+.section-dark h2,
+.section-dark h3 {
+    color: white;
+}
+
+.section-dark p {
+    color: rgba(255,255,255,.7);
+}
+
+/* 9. CARDS */
+.card,
+.service-card,
+.department-card,
+.project-card,
+.team-card,
+.feature-card,
+.expansion-card {
+    position: relative;
+    padding: 28px;
+    background: white;
+    border: 1px solid var(--gm-border);
+    border-radius: var(--gm-radius);
+    box-shadow: 0 5px 25px rgba(7,23,19,.035);
+    transition: transform .35s ease, box-shadow .35s ease,
+                border-color .35s ease;
+}
+
+.card:hover,
+.service-card:hover,
+.department-card:hover,
+.project-card:hover,
+.team-card:hover,
+.feature-card:hover,
+.expansion-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(8,123,84,.3);
+    box-shadow: var(--gm-shadow);
+}
+
+.card h3,
+.service-card h3,
+.department-card h3,
+.project-card h3,
+.team-card h3,
+.feature-card h3 {
+    margin-top: 12px;
+}
+
+.card-icon,
+.service-icon,
+.feature-icon {
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    border-radius: 15px;
+    color: var(--gm-emerald);
+    background: rgba(8,123,84,.09);
+    font-size: 1.45rem;
+}
+
+/* 10. GRID LAYOUTS */
+.services-grid,
+.departments-grid,
+.projects-grid,
+.features-grid,
+.team-grid,
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* 11. ABOUT / APPROACH */
+.approach {
+    padding: 35px;
+    background: linear-gradient(135deg, #0b211b, #12372b);
+    color: white;
+    border-radius: 22px;
+    box-shadow: var(--gm-shadow);
+}
+
+.approach h2,
+.approach h3 {
+    color: white;
+}
+
+.approach p {
+    color: rgba(255,255,255,.75);
+}
+
+/* 12. PORTFOLIO AND PROJECTS */
+.portfolio-placeholder {
+    min-height: 220px;
+    display: grid;
+    place-items: center;
+    padding: 25px;
+    text-align: center;
+    border-radius: 15px;
+    background:
+        radial-gradient(circle at 70% 20%, rgba(16,168,117,.22), transparent 35%),
+        linear-gradient(135deg, #0b211b, #12372b);
+    color: white;
+}
+
+.portfolio-placeholder h3 {
+    color: white;
+}
+
+/* 13. STATISTICS */
+.stat-card,
+.stat-box {
+    padding: 28px;
+    text-align: center;
+    border-radius: 18px;
+    background: white;
+    border: 1px solid var(--gm-border);
+}
+
+.stat-card h2,
+.stat-box h2 {
+    color: var(--gm-emerald);
+    font-size: 2.6rem;
+    margin-bottom: 5px;
+}
+
+/* 14. FORMS */
+form {
+    width: 100%;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 14px 16px;
+    margin: 7px 0 17px;
+    color: var(--gm-ink);
+    background: white;
+    border: 1px solid #dce4de;
+    border-radius: 11px;
+    outline: none;
+    transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--gm-emerald);
+    box-shadow: 0 0 0 4px rgba(8,123,84,.09);
+}
+
+label {
+    color: var(--gm-ink);
+    font-weight: 650;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* 15. FAQ */
+.faq-item {
+    margin-bottom: 14px;
+    padding: 20px 24px;
+    background: white;
+    border: 1px solid var(--gm-border);
+    border-radius: 13px;
+}
+
+.faq-item h3 {
+    font-size: 1.05rem;
+}
+
+/* 16. CTA SECTION */
+.page-cta,
+.cta-section {
+    padding: 75px 7%;
+    text-align: center;
+    color: white;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(16,168,117,.2), transparent 35%),
+        linear-gradient(120deg, var(--gm-ink), var(--gm-ink-3));
+}
+
+.page-cta h2,
+.cta-section h2 {
+    color: white;
+}
+
+.page-cta p,
+.cta-section p {
+    color: rgba(255,255,255,.75);
+}
+
+/* 17. FOOTER */
+footer,
+.footer {
+    padding: 65px 7% 25px;
+    color: white;
+    background: #04100c;
+}
+
+footer h3,
+footer h4,
+.footer h3,
+.footer h4 {
+    color: white;
+}
+
+footer p,
+.footer p {
+    color: rgba(255,255,255,.62);
+}
+
+footer a,
+.footer a {
+    color: rgba(255,255,255,.75);
+}
+
+footer a:hover,
+.footer a:hover {
+    color: var(--gm-gold);
+}
+
+.footer-bottom {
+    margin-top: 35px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,.12);
+    color: rgba(255,255,255,.5);
+    font-size: .85rem;
+}
+
+/* 18. TABLES */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    padding: 15px;
+    color: white;
+    text-align: left;
+    background: var(--gm-ink-2);
+}
+
+td {
+    padding: 14px 15px;
+    border-bottom: 1px solid var(--gm-border);
+}
+
+tr:hover td {
+    background: #f7faf8;
+}
+
+/* 19. BADGES */
+.badge,
+.tag,
+.status {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 999px;
+    color: var(--gm-emerald);
+    background: rgba(8,123,84,.09);
+    font-size: .78rem;
+    font-weight: 750;
+}
+
+/* 20. ANIMATIONS */
+@keyframes slowRotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content {
+    animation: fadeUp .9s ease both;
+}
+
+.card,
+.service-card,
+.department-card,
+.feature-card {
+    animation: fadeUp .7s ease both;
+}
+
+/* 21. RESPONSIVE DESIGN */
+@media (max-width: 1000px) {
+    .services-grid,
+    .departments-grid,
+    .projects-grid,
+    .features-grid,
+    .team-grid,
+    .cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navbar {
+        padding-left: 4%;
+        padding-right: 4%;
+    }
+
+    .nav-links,
+    .nav-menu,
+    .navbar ul {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 570px;
+        padding: 85px 7%;
+    }
+
+    .hero::after {
+        width: 300px;
+        height: 300px;
+        right: -180px;
+    }
+
+    .page-hero {
+        padding: 75px 6%;
+    }
+
+    .section,
+    .content-section {
+        padding: 65px 6%;
+    }
+
+    .services-grid,
+    .departments-grid,
+    .projects-grid,
+    .features-grid,
+    .team-grid,
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-links,
+    .nav-menu,
+    .navbar ul {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .card,
+    .service-card,
+    .department-card,
+    .project-card {
+        padding: 23px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .hero {
+        min-height: 520px;
+        padding: 70px 6%;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .btn,
+    button,
+    .button {
+        padding: 12px 19px;
+    }
+
+    footer,
+    .footer {
+        padding: 45px 6% 20px;
+    }
+}
+
+/* 22. ACCESSIBILITY */
+:focus-visible {
+    outline: 3px solid var(--gm-gold);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
