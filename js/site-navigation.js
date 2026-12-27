@@ -1,6 +1,8 @@
 
-// GOLDEN MARKETING
-// Corporate Navigation System
+/* =========================================================
+   GOLDEN MARKETING
+   CORPORATE NAVIGATION SYSTEM
+   ========================================================= */
 
 document.addEventListener("DOMContentLoaded", () => {
 
@@ -8,37 +10,74 @@ document.addEventListener("DOMContentLoaded", () => {
 
     if (!nav) return;
 
-    // Helper: Check whether a navigation link already exists
     function linkExists(container, href) {
         return [...container.querySelectorAll("a")]
             .some(link => link.getAttribute("href") === href);
     }
 
-    // Helper: Create a navigation link
     function createLink(href, text) {
         const link = document.createElement("a");
+
         link.href = href;
         link.textContent = text;
+
         return link;
     }
 
-    // 1. COMPANY DROPDOWN
-    let companyMenu = nav.querySelector(".company-dropdown");
+    function createDropdown(className, label, links) {
 
-    if (!companyMenu) {
-        companyMenu = document.createElement("details");
-        companyMenu.className = "nav-dropdown company-dropdown";
+        let menu = nav.querySelector("." + className);
 
-        companyMenu.innerHTML = `
-            <summary>Company</summary>
-            <div class="dropdown-menu">
-                <a href="leadership.html">Leadership & Governance</a>
-                <a href="departments.html">Departments</a>
-            </div>
-        `;
+        if (menu) return menu;
 
-        const servicesLink = [...nav.querySelectorAll("a")]
-            .find(link => link.getAttribute("href") === "services.html");
+        menu = document.createElement("details");
+        menu.className = "nav-dropdown " + className;
+
+        const summary = document.createElement("summary");
+        summary.textContent = label;
+
+        const dropdown = document.createElement("div");
+        dropdown.className = "dropdown-menu";
+
+        links.forEach(item => {
+            dropdown.appendChild(
+                createLink(item.href, item.text)
+            );
+        });
+
+        menu.append(summary, dropdown);
+
+        return menu;
+    }
+
+    /* COMPANY MENU */
+
+    const companyMenu = createDropdown(
+        "company-dropdown",
+        "Company",
+        [
+            {
+                href: "about.html",
+                text: "About Us"
+            },
+            {
+                href: "leadership.html",
+                text: "Leadership & Governance"
+            },
+            {
+                href: "departments.html",
+                text: "Departments"
+            }
+        ]
+    );
+
+    if (!companyMenu.parentElement) {
+
+        const servicesLink = [
+            ...nav.querySelectorAll("a")
+        ].find(link =>
+            link.getAttribute("href") === "services.html"
+        );
 
         if (servicesLink) {
             servicesLink.after(companyMenu);
@@ -47,25 +86,30 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // 2. OUR WORK DROPDOWN
-    let workMenu = nav.querySelector(".work-dropdown");
+    /* OUR WORK MENU */
 
-    if (!workMenu) {
-        workMenu = document.createElement("details");
-        workMenu.className = "nav-dropdown work-dropdown";
+    const workMenu = createDropdown(
+        "work-dropdown",
+        "Our Work",
+        [
+            {
+                href: "projects.html",
+                text: "Projects"
+            },
+            {
+                href: "portfolio.html",
+                text: "Portfolio"
+            }
+        ]
+    );
 
-        workMenu.innerHTML = `
-            <summary>Our Work</summary>
-            <div class="dropdown-menu">
-                <a href="projects.html">Projects</a>
-                <a href="portfolio.html">Portfolio</a>
-            </div>
-        `;
+    if (!workMenu.parentElement) {
 
-        const approachLink = [...nav.querySelectorAll("a")]
-            .find(link =>
-                link.textContent.trim().includes("Our Approach")
-            );
+        const approachLink = [
+            ...nav.querySelectorAll("a")
+        ].find(link =>
+            link.textContent.trim().includes("Our Approach")
+        );
 
         if (approachLink) {
             approachLink.before(workMenu);
@@ -74,53 +118,61 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     }
 
-    // 3. CAREERS LINK
-    if (!linkExists(nav, "careers.html")) {
-        const careersLink = createLink("careers.html", "Careers");
+    /* ADDITIONAL NAVIGATION LINKS */
 
-        const faqLink = [...nav.querySelectorAll("a")]
-            .find(link => link.getAttribute("href") === "faq.html");
-
-        if (faqLink) {
-            faqLink.before(careersLink);
-        } else {
-            nav.appendChild(careersLink);
+    const additionalLinks = [
+        {
+            href: "careers.html",
+            text: "Careers"
+        },
+        {
+            href: "faq.html",
+            text: "FAQs"
         }
-    }
+    ];
 
-    // 4. FAQs LINK
-    if (!linkExists(nav, "faq.html")) {
-        nav.appendChild(createLink("faq.html", "FAQs"));
-    }
+    additionalLinks.forEach(item => {
 
-    // 5. CLOSE OTHER DROPDOWNS WHEN ONE OPENS
+        if (!linkExists(nav, item.href)) {
+            nav.appendChild(
+                createLink(item.href, item.text)
+            );
+        }
+
+    });
+
+    /* CLOSE OTHER DROPDOWNS */
+
     nav.querySelectorAll(".nav-dropdown").forEach(menu => {
-
-        if (menu.dataset.listenerAdded === "true") return;
-
-        menu.dataset.listenerAdded = "true";
 
         menu.addEventListener("toggle", () => {
 
-            if (menu.open) {
-                nav.querySelectorAll(".nav-dropdown").forEach(other => {
-                    if (other !== menu) {
-                        other.open = false;
-                    }
-                });
-            }
+            if (!menu.open) return;
+
+            nav.querySelectorAll(".nav-dropdown").forEach(other => {
+
+                if (other !== menu) {
+                    other.open = false;
+                }
+
+            });
 
         });
+
     });
 
-    // 6. FOOTER LEGAL LINKS
+    /* FOOTER LINKS */
+
     const footer = document.querySelector("footer");
 
     if (footer) {
 
-        let footerLinks = footer.querySelector(".footer-legal-links");
+        let footerLinks = footer.querySelector(
+            ".footer-legal-links"
+        );
 
         if (!footerLinks) {
+
             footerLinks = document.createElement("div");
             footerLinks.className = "footer-legal-links";
 
@@ -128,27 +180,43 @@ document.addEventListener("DOMContentLoaded", () => {
             footerLinks.style.flexWrap = "wrap";
             footerLinks.style.justifyContent = "center";
             footerLinks.style.gap = "18px";
-            footerLinks.style.padding = "15px 10px";
+            footerLinks.style.padding = "18px 10px";
 
             footer.appendChild(footerLinks);
+
         }
 
         const legalPages = [
-            { href: "faq.html", text: "FAQs" },
-            { href: "careers.html", text: "Careers" },
-            { href: "privacy-policy.html", text: "Privacy Policy" },
-            { href: "terms-of-use.html", text: "Terms of Use" }
+            {
+                href: "faq.html",
+                text: "FAQs"
+            },
+            {
+                href: "careers.html",
+                text: "Careers"
+            },
+            {
+                href: "privacy-policy.html",
+                text: "Privacy Policy"
+            },
+            {
+                href: "terms-of-use.html",
+                text: "Terms of Use"
+            }
         ];
 
-        legalPages.forEach(page => {
+        legalPages.forEach(item => {
 
-            if (!linkExists(footerLinks, page.href)) {
+            if (!linkExists(footerLinks, item.href)) {
+
                 footerLinks.appendChild(
-                    createLink(page.href, page.text)
+                    createLink(item.href, item.text)
                 );
+
             }
 
         });
+
     }
 
 });
